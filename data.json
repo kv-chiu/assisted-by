@@ -1,16 +1,16 @@
 {
-  "total_commits": 7442,
-  "total_tags": 7598,
-  "total_insertions": 343815,
-  "total_deletions": 130605,
+  "total_commits": 7451,
+  "total_tags": 7607,
+  "total_insertions": 343901,
+  "total_deletions": 130683,
   "vendor_counts": [
     [
       "Unknown",
-      2979
+      2986
     ],
     [
       "Anthropic",
-      2946
+      2947
     ],
     [
       "OpenAI",
@@ -22,7 +22,7 @@
     ],
     [
       "DeepSeek",
-      135
+      136
     ],
     [
       "Greg KH (local LLM fuzzer)",
@@ -67,6 +67,7 @@
       "glm-5.3": 2,
       "qwen3.8-max": 2,
       "deepseek-v4-pro": 2,
+      "mythos-5.2": 1,
       "claude-mythos-5-2": 1,
       "Haiku 5.5": 1,
       "Opus 5.0": 1,
@@ -85,42 +86,15 @@
       "4.5": 1,
       "Claude (Anthropic Claude Code)": 1
     },
-    "Google": {
-      "Gemini 3.1 Pro": 357,
-      "Gemini 3.5": 134,
-      "Google Gemini 3": 27,
-      "Gemini 3.6": 18,
-      "": 13,
-      "Gemini 3.8": 12,
-      "Gemini 3.5 Pro": 9,
-      "gemini-4-neon": 5,
-      "unknown-version": 5,
-      "gemini-3-flash": 5,
-      "Gemini 3.6 Pro": 4,
-      "Gemini-Next": 4,
-      "Gemini 3.7": 3,
-      "Gemini 3.8 Pro": 2,
-      "Gemini 4 Argon": 2,
-      "Gemini 3.1": 2,
-      "Gemini 3.7 Pro": 2,
-      "unknown-model": 2,
-      "gemini-3-pro-preview": 2,
-      "gemini-3 #debug": 2,
-      "Pro [AI_Reviewer] [Sashiko_Linter]": 1,
-      "Gemini 1.5 Pro": 1,
-      "gemini-next": 1,
-      "gemini": 1,
-      "Pro": 1
-    },
     "Unknown": {
-      "LLM": 2211,
+      "LLM": 2216,
       "LOLLM # finding obvious bugs": 165,
       "big-pickle": 63,
       "gpt 5": 41,
       "hy3-free": 35,
       "LLM coccinelle": 32,
       "kres:claude-opus-4-7": 25,
-      "unspecified": 17,
+      "unspecified": 19,
       "kres (claude-opus-4-7)": 17,
       "GitHub_Copilot:claude-sonnet-4.6": 17,
       "Bynario AI": 15,
@@ -270,10 +244,37 @@
     },
     "DeepSeek": {
       "DeepSeek V4": 56,
-      "DeepSeek V4.1": 38,
+      "DeepSeek V4.1": 39,
       "DeepSeek V3.2": 35,
       "DeepSeek V3": 5,
       "deepseek-4-flash # finding the race condition": 1
+    },
+    "Google": {
+      "Gemini 3.1 Pro": 357,
+      "Gemini 3.5": 134,
+      "Google Gemini 3": 27,
+      "Gemini 3.6": 18,
+      "": 13,
+      "Gemini 3.8": 12,
+      "Gemini 3.5 Pro": 9,
+      "gemini-4-neon": 5,
+      "unknown-version": 5,
+      "gemini-3-flash": 5,
+      "Gemini 3.6 Pro": 4,
+      "Gemini-Next": 4,
+      "Gemini 3.7": 3,
+      "Gemini 3.8 Pro": 2,
+      "Gemini 4 Argon": 2,
+      "Gemini 3.1": 2,
+      "Gemini 3.7 Pro": 2,
+      "unknown-model": 2,
+      "gemini-3-pro-preview": 2,
+      "gemini-3 #debug": 2,
+      "Pro [AI_Reviewer] [Sashiko_Linter]": 1,
+      "Gemini 1.5 Pro": 1,
+      "gemini-next": 1,
+      "gemini": 1,
+      "Pro": 1
     },
     "OpenAI": {
       "GPT-5.5": 222,
@@ -319,20 +320,20 @@
   },
   "vendor_lines": {
     "Anthropic": {
-      "ins": 162253,
-      "del": 44715
+      "ins": 162255,
+      "del": 44718
+    },
+    "Unknown": {
+      "ins": 101077,
+      "del": 39916
+    },
+    "DeepSeek": {
+      "ins": 2291,
+      "del": 713
     },
     "Google": {
       "ins": 57221,
       "del": 35739
-    },
-    "Unknown": {
-      "ins": 100996,
-      "del": 39842
-    },
-    "DeepSeek": {
-      "ins": 2288,
-      "del": 712
     },
     "OpenAI": {
       "ins": 21610,
@@ -354,7 +355,7 @@
   "model_counts": [
     [
       "Unknown \u2014 LLM",
-      2211
+      2216
     ],
     [
       "Anthropic \u2014 Opus",
@@ -438,7 +439,7 @@
     ],
     [
       "DeepSeek \u2014 DeepSeek V4.1",
-      38
+      39
     ],
     [
       "Anthropic \u2014 Sonnet 4.5",
@@ -493,16 +494,16 @@
       23
     ],
     [
+      "Unknown \u2014 unspecified",
+      19
+    ],
+    [
       "Z.ai \u2014 GLM-5.2",
       18
     ],
     [
       "Google \u2014 Gemini 3.6",
       18
-    ],
-    [
-      "Unknown \u2014 unspecified",
-      17
     ],
     [
       "Unknown \u2014 kres (claude-opus-4-7)",
@@ -915,6 +916,10 @@
     [
       "Google \u2014 gemini-3 #debug",
       2
+    ],
+    [
+      "Anthropic \u2014 mythos-5.2",
+      1
     ],
     [
       "Unknown \u2014 Perfloop",
@@ -1402,6 +1407,22 @@
     ]
   ],
   "model_lines": {
+    "Anthropic \u2014 mythos-5.2": {
+      "ins": 2,
+      "del": 3
+    },
+    "Unknown \u2014 unspecified": {
+      "ins": 632,
+      "del": 387
+    },
+    "DeepSeek \u2014 DeepSeek V4.1": {
+      "ins": 242,
+      "del": 87
+    },
+    "Unknown \u2014 LLM": {
+      "ins": 84844,
+      "del": 33708
+    },
     "Anthropic \u2014 Opus": {
       "ins": 29561,
       "del": 7701
@@ -1410,17 +1431,9 @@
       "ins": 208,
       "del": 4
     },
-    "Unknown \u2014 LLM": {
-      "ins": 84804,
-      "del": 33651
-    },
     "Anthropic \u2014 Opus 5.5": {
       "ins": 9243,
       "del": 2658
-    },
-    "DeepSeek \u2014 DeepSeek V4.1": {
-      "ins": 239,
-      "del": 86
     },
     "Anthropic \u2014 Opus 4.8": {
       "ins": 46081,
@@ -1681,10 +1694,6 @@
     "Unknown \u2014 ARTIST LLM": {
       "ins": 18,
       "del": 6
-    },
-    "Unknown \u2014 unspecified": {
-      "ins": 591,
-      "del": 370
     },
     "Anthropic \u2014 fable-5.1": {
       "ins": 4,
@@ -2454,11 +2463,11 @@
   "tool_counts": [
     [
       "Unknown",
-      2823
+      2828
     ],
     [
       "Direct / API",
-      2519
+      2521
     ],
     [
       "GitHub Copilot",
@@ -2478,7 +2487,7 @@
     ],
     [
       "Cursor",
-      193
+      195
     ],
     [
       "Local LLM fuzzer",
@@ -2507,12 +2516,16 @@
   ],
   "tool_lines": {
     "Direct / API": {
-      "ins": 90047,
-      "del": 33158
+      "ins": 90052,
+      "del": 33162
+    },
+    "Cursor": {
+      "ins": 8413,
+      "del": 2481
     },
     "Unknown": {
-      "ins": 98299,
-      "del": 37734
+      "ins": 98339,
+      "del": 37791
     },
     "OpenCode": {
       "ins": 8324,
@@ -2529,10 +2542,6 @@
     "Claude Code": {
       "ins": 1259,
       "del": 364
-    },
-    "Cursor": {
-      "ins": 8372,
-      "del": 2464
     },
     "Kiro": {
       "ins": 855,
@@ -2560,6 +2569,20 @@
     }
   },
   "model_tools": {
+    "Anthropic \u2014 mythos-5.2": {
+      "Direct / API": 1
+    },
+    "Unknown \u2014 unspecified": {
+      "Cursor": 12,
+      "GitHub Copilot": 5,
+      "OpenCode": 2
+    },
+    "DeepSeek \u2014 DeepSeek V4.1": {
+      "Direct / API": 39
+    },
+    "Unknown \u2014 LLM": {
+      "Unknown": 2216
+    },
     "Anthropic \u2014 Opus": {
       "Direct / API": 393,
       "GitHub Copilot": 157,
@@ -2570,9 +2593,6 @@
     "Google \u2014 gemini-4-neon": {
       "Direct / API": 5
     },
-    "Unknown \u2014 LLM": {
-      "Unknown": 2211
-    },
     "Anthropic \u2014 Opus 5.5": {
       "Direct / API": 272,
       "OpenCode": 16,
@@ -2580,9 +2600,6 @@
       "Claude Code": 6,
       "Cursor": 2,
       "Kiro": 1
-    },
-    "DeepSeek \u2014 DeepSeek V4.1": {
-      "Direct / API": 38
     },
     "Anthropic \u2014 Opus 4.8": {
       "Direct / API": 361,
@@ -2810,11 +2827,6 @@
     },
     "Unknown \u2014 ARTIST LLM": {
       "Unknown": 4
-    },
-    "Unknown \u2014 unspecified": {
-      "Cursor": 10,
-      "GitHub Copilot": 5,
-      "OpenCode": 2
     },
     "Anthropic \u2014 fable-5.1": {
       "Direct / API": 2
@@ -3424,12 +3436,12 @@
       221
     ],
     [
-      "Karl Mehltretter",
+      "Rosen Penev",
       218
     ],
     [
-      "Rosen Penev",
-      217
+      "Karl Mehltretter",
+      218
     ],
     [
       "Darrick J. Wong",
@@ -3757,7 +3769,7 @@
     "2026-10-30": 8,
     "2026-10-31": 3,
     "2026-11-01": 6,
-    "2026-11-02": 88,
+    "2026-11-02": 89,
     "2026-11-03": 23,
     "2026-11-04": 25,
     "2026-11-05": 36,
@@ -3775,7 +3787,7 @@
     "2026-11-17": 10,
     "2026-11-18": 18,
     "2026-11-19": 36,
-    "2026-11-20": 56,
+    "2026-11-20": 57,
     "2026-11-22": 1,
     "2026-11-23": 25,
     "2026-11-24": 10,
@@ -3799,11 +3811,12 @@
     "2026-12-13": 34,
     "2026-12-14": 21,
     "2026-12-15": 22,
-    "2026-12-16": 24,
+    "2026-12-16": 26,
     "2026-12-17": 55,
     "2026-12-18": 7,
     "2026-12-19": 8,
-    "2026-12-22": 1
+    "2026-12-22": 1,
+    "2026-12-23": 5
   },
   "by_date_lines": {
     "2026-01-13": {
@@ -4711,8 +4724,8 @@
       "del": 15
     },
     "2026-11-02": {
-      "ins": 8260,
-      "del": 813
+      "ins": 8263,
+      "del": 814
     },
     "2026-11-03": {
       "ins": 370,
@@ -4784,7 +4797,7 @@
     },
     "2026-11-20": {
       "ins": 899,
-      "del": 247
+      "del": 251
     },
     "2026-11-22": {
       "ins": 1,
@@ -4879,8 +4892,8 @@
       "del": 1104
     },
     "2026-12-16": {
-      "ins": 522,
-      "del": 622
+      "ins": 554,
+      "del": 673
     },
     "2026-12-17": {
       "ins": 2249,
@@ -4897,6 +4910,10 @@
     "2026-12-22": {
       "ins": 3,
       "del": 1
+    },
+    "2026-12-23": {
+      "ins": 51,
+      "del": 22
     }
   },
   "daily_dimensions": {
@@ -5944,8 +5961,8 @@
       "models": {
         "Anthropic \u2014 Sonnet 4.5": 2,
         "DeepSeek \u2014 DeepSeek V3.2": 4,
-        "Anthropic \u2014 Opus 4.6": 3,
         "Unknown \u2014 AGENT_NAME:MODEL_VERSION [TOOL1] [TOOL2]": 1,
+        "Anthropic \u2014 Opus 4.6": 3,
         "Anthropic \u2014 Sonnet 4.6": 1
       },
       "tools": {
@@ -5976,13 +5993,13 @@
           "ins": 6,
           "del": 7
         },
-        "Anthropic \u2014 Opus 4.6": {
-          "ins": 102,
-          "del": 17
-        },
         "Unknown \u2014 AGENT_NAME:MODEL_VERSION [TOOL1] [TOOL2]": {
           "ins": 11,
           "del": 1
+        },
+        "Anthropic \u2014 Opus 4.6": {
+          "ins": 102,
+          "del": 17
         },
         "Anthropic \u2014 Sonnet 4.6": {
           "ins": 171,
@@ -8480,8 +8497,8 @@
         "Anthropic \u2014 Opus 4.6": 2,
         "Google \u2014 gemini-3-flash": 2,
         "Google \u2014 Gemini 3.1 Pro": 1,
-        "Z.ai \u2014 GLM-4.7": 15,
         "Anthropic \u2014 Sonnet 4.5": 15,
+        "Z.ai \u2014 GLM-4.7": 15,
         "Unknown \u2014 kres (claude-opus-4-7)": 1,
         "Google \u2014 gemini": 1
       },
@@ -8527,11 +8544,11 @@
           "ins": 1,
           "del": 0
         },
-        "Z.ai \u2014 GLM-4.7": {
+        "Anthropic \u2014 Sonnet 4.5": {
           "ins": 4326,
           "del": 11
         },
-        "Anthropic \u2014 Sonnet 4.5": {
+        "Z.ai \u2014 GLM-4.7": {
           "ins": 4326,
           "del": 11
         },
@@ -11889,8 +11906,8 @@
       },
       "models": {
         "Anthropic \u2014 Opus 4.6": 2,
-        "Anthropic \u2014 Opus 4.8": 16,
         "Unknown \u2014 Fable:5": 1,
+        "Anthropic \u2014 Opus 4.8": 16,
         "Anthropic \u2014 Opus 4.7": 3,
         "OpenAI \u2014 GPT-5.5": 14,
         "Unknown \u2014 Bynario AI": 1,
@@ -11922,13 +11939,13 @@
           "ins": 15,
           "del": 45
         },
-        "Anthropic \u2014 Opus 4.8": {
-          "ins": 339,
-          "del": 165
-        },
         "Unknown \u2014 Fable:5": {
           "ins": 13,
           "del": 2
+        },
+        "Anthropic \u2014 Opus 4.8": {
+          "ins": 339,
+          "del": 165
         },
         "Anthropic \u2014 Opus 4.7": {
           "ins": 53,
@@ -13604,8 +13621,8 @@
       "vendors": {
         "Anthropic": 14,
         "Google": 3,
-        "Z.ai": 1,
         "OpenAI": 2,
+        "Z.ai": 1,
         "Unknown": 8
       },
       "models": {
@@ -13638,13 +13655,13 @@
           "ins": 14,
           "del": 8
         },
-        "Z.ai": {
-          "ins": 6,
-          "del": 1
-        },
         "OpenAI": {
           "ins": 8,
           "del": 2
+        },
+        "Z.ai": {
+          "ins": 6,
+          "del": 1
         },
         "Unknown": {
           "ins": 73,
@@ -14573,8 +14590,8 @@
       "models": {
         "Google \u2014 unknown-version": 4,
         "Google \u2014 unknown-model": 1,
-        "Unknown \u2014 kimi-cli:kimi-k2.7 code": 1,
         "OpenAI \u2014 GPT-5.2": 1,
+        "Unknown \u2014 kimi-cli:kimi-k2.7 code": 1,
         "Anthropic \u2014 Sonnet 4.6": 4,
         "Unknown \u2014 big-pickle": 1,
         "Anthropic \u2014 Opus": 3,
@@ -14587,8 +14604,8 @@
       },
       "tools": {
         "Direct / API": 13,
-        "GitHub Copilot": 1,
         "Unknown": 3,
+        "GitHub Copilot": 1,
         "OpenCode": 6,
         "Antigravity": 8,
         "Codex": 1
@@ -14624,11 +14641,11 @@
           "ins": 2,
           "del": 3
         },
-        "Unknown \u2014 kimi-cli:kimi-k2.7 code": {
+        "OpenAI \u2014 GPT-5.2": {
           "ins": 3,
           "del": 0
         },
-        "OpenAI \u2014 GPT-5.2": {
+        "Unknown \u2014 kimi-cli:kimi-k2.7 code": {
           "ins": 3,
           "del": 0
         },
@@ -14674,13 +14691,13 @@
           "ins": 144,
           "del": 51
         },
-        "GitHub Copilot": {
-          "ins": 3,
-          "del": 0
-        },
         "Unknown": {
           "ins": 618,
           "del": 13
+        },
+        "GitHub Copilot": {
+          "ins": 3,
+          "del": 0
         },
         "OpenCode": {
           "ins": 279,
@@ -15345,16 +15362,16 @@
       "vendors": {
         "Google": 7,
         "Anthropic": 12,
-        "Unknown": 4,
         "DeepSeek": 2,
+        "Unknown": 4,
         "OpenAI": 5
       },
       "models": {
         "Google \u2014 Gemini 3.6": 2,
         "Google \u2014 Gemini 3.5": 5,
         "Unknown \u2014 mimo-v2.5-free": 2,
-        "DeepSeek \u2014 DeepSeek V4": 2,
         "Anthropic \u2014 Opus 4.6": 8,
+        "DeepSeek \u2014 DeepSeek V4": 2,
         "Anthropic \u2014 Sonnet 4.6": 1,
         "Unknown \u2014 LLM": 1,
         "OpenAI \u2014 GPT-5": 1,
@@ -15379,13 +15396,13 @@
           "ins": 849,
           "del": 554
         },
-        "Unknown": {
-          "ins": 141,
-          "del": 72
-        },
         "DeepSeek": {
           "ins": 130,
           "del": 52
+        },
+        "Unknown": {
+          "ins": 141,
+          "del": 72
         },
         "OpenAI": {
           "ins": 288,
@@ -15405,13 +15422,13 @@
           "ins": 130,
           "del": 52
         },
-        "DeepSeek \u2014 DeepSeek V4": {
-          "ins": 130,
-          "del": 52
-        },
         "Anthropic \u2014 Opus 4.6": {
           "ins": 526,
           "del": 459
+        },
+        "DeepSeek \u2014 DeepSeek V4": {
+          "ins": 130,
+          "del": 52
         },
         "Anthropic \u2014 Sonnet 4.6": {
           "ins": 112,
@@ -15902,8 +15919,8 @@
         "Anthropic \u2014 Opus 4.8": 40,
         "Anthropic \u2014 Sonnet": 4,
         "Unknown \u2014 LLM": 7,
-        "Anthropic \u2014 Opus 4.7": 3,
         "Google \u2014 Gemini 3.1 Pro": 1,
+        "Anthropic \u2014 Opus 4.7": 3,
         "OpenAI \u2014 GPT-5": 2,
         "OpenAI \u2014 GPT-5.6": 4,
         "OpenAI \u2014 GPT-5.4": 1,
@@ -15960,13 +15977,13 @@
           "ins": 542,
           "del": 59
         },
-        "Anthropic \u2014 Opus 4.7": {
-          "ins": 689,
-          "del": 17
-        },
         "Google \u2014 Gemini 3.1 Pro": {
           "ins": 591,
           "del": 1
+        },
+        "Anthropic \u2014 Opus 4.7": {
+          "ins": 689,
+          "del": 17
         },
         "OpenAI \u2014 GPT-5": {
           "ins": 5,
@@ -19476,8 +19493,8 @@
         "Unknown \u2014 LLM coccinelle": 1,
         "Anthropic \u2014 Opus": 3,
         "Z.ai \u2014 GLM-5.1": 3,
-        "Unknown \u2014 UOS-AI": 1,
-        "Unknown \u2014 CodeBuddy:Hy4 preview": 1
+        "Unknown \u2014 CodeBuddy:Hy4 preview": 1,
+        "Unknown \u2014 UOS-AI": 1
       },
       "tools": {
         "Codex": 3,
@@ -19542,11 +19559,11 @@
           "ins": 9,
           "del": 10
         },
-        "Unknown \u2014 UOS-AI": {
+        "Unknown \u2014 CodeBuddy:Hy4 preview": {
           "ins": 3,
           "del": 7
         },
-        "Unknown \u2014 CodeBuddy:Hy4 preview": {
+        "Unknown \u2014 UOS-AI": {
           "ins": 3,
           "del": 7
         }
@@ -22655,8 +22672,8 @@
         "Z.ai": 4,
         "OpenAI": 1,
         "Anthropic": 11,
-        "Google": 1,
-        "DeepSeek": 1
+        "DeepSeek": 1,
+        "Google": 1
       },
       "models": {
         "Unknown \u2014 LLM": 33,
@@ -22666,8 +22683,8 @@
         "Anthropic \u2014 claude-fable-5": 3,
         "Anthropic \u2014 Opus": 3,
         "Anthropic \u2014 claude-mythos-5": 2,
-        "DeepSeek \u2014 DeepSeek V3": 1,
         "Google \u2014 Gemini 3.1": 1,
+        "DeepSeek \u2014 DeepSeek V3": 1,
         "Unknown \u2014 LOLLM # finding obvious bugs": 11,
         "Anthropic \u2014 unspecified": 1
       },
@@ -22694,11 +22711,11 @@
           "ins": 335,
           "del": 105
         },
-        "Google": {
+        "DeepSeek": {
           "ins": 16,
           "del": 19
         },
-        "DeepSeek": {
+        "Google": {
           "ins": 16,
           "del": 19
         }
@@ -22732,11 +22749,11 @@
           "ins": 51,
           "del": 0
         },
-        "DeepSeek \u2014 DeepSeek V3": {
+        "Google \u2014 Gemini 3.1": {
           "ins": 16,
           "del": 19
         },
-        "Google \u2014 Gemini 3.1": {
+        "DeepSeek \u2014 DeepSeek V3": {
           "ins": 16,
           "del": 19
         },
@@ -23202,8 +23219,8 @@
         "Anthropic \u2014 Opus 5.5": 5,
         "Anthropic \u2014 claude-fable-5": 12,
         "Unknown \u2014 gpt-6-astra": 1,
-        "DeepSeek \u2014 DeepSeek V4": 7,
         "Unknown \u2014 Sashiko-0.2.5:gemini-3.1-pro-preview": 4,
+        "DeepSeek \u2014 DeepSeek V4": 7,
         "Unknown \u2014 LLM codeql": 1,
         "Anthropic \u2014 Opus 4.8": 1,
         "Google \u2014 ": 2,
@@ -23281,13 +23298,13 @@
           "ins": 32,
           "del": 7
         },
-        "DeepSeek \u2014 DeepSeek V4": {
-          "ins": 161,
-          "del": 30
-        },
         "Unknown \u2014 Sashiko-0.2.5:gemini-3.1-pro-preview": {
           "ins": 69,
           "del": 14
+        },
+        "DeepSeek \u2014 DeepSeek V4": {
+          "ins": 161,
+          "del": 30
         },
         "Unknown \u2014 LLM codeql": {
           "ins": 8,
@@ -24980,19 +24997,19 @@
       }
     },
     "2026-11-02": {
-      "patches": 88,
+      "patches": 89,
       "lines": {
-        "ins": 8260,
-        "del": 813
+        "ins": 8263,
+        "del": 814
       },
       "vendors": {
-        "Unknown": 67,
+        "Unknown": 68,
         "OpenAI": 4,
         "Anthropic": 15,
         "Z.ai": 5
       },
       "models": {
-        "Unknown \u2014 LLM": 54,
+        "Unknown \u2014 LLM": 55,
         "OpenAI \u2014 GPT-5.6": 2,
         "Unknown \u2014 gpt 5": 9,
         "Anthropic \u2014 Opus 5.5": 11,
@@ -25003,7 +25020,7 @@
         "Unknown \u2014 Yaga Agent HackerSec Claude:claude-opus-5-5": 1
       },
       "tools": {
-        "Unknown": 67,
+        "Unknown": 68,
         "Codex": 4,
         "Direct / API": 13,
         "OpenCode": 4,
@@ -25011,8 +25028,8 @@
       },
       "vendor_lines": {
         "Unknown": {
-          "ins": 7552,
-          "del": 466
+          "ins": 7555,
+          "del": 467
         },
         "OpenAI": {
           "ins": 95,
@@ -25029,8 +25046,8 @@
       },
       "model_lines": {
         "Unknown \u2014 LLM": {
-          "ins": 7311,
-          "del": 422
+          "ins": 7314,
+          "del": 423
         },
         "OpenAI \u2014 GPT-5.6": {
           "ins": 46,
@@ -25067,8 +25084,8 @@
       },
       "tool_lines": {
         "Unknown": {
-          "ins": 7552,
-          "del": 466
+          "ins": 7555,
+          "del": 467
         },
         "Codex": {
           "ins": 95,
@@ -26357,14 +26374,14 @@
       }
     },
     "2026-11-20": {
-      "patches": 56,
+      "patches": 57,
       "lines": {
         "ins": 899,
-        "del": 247
+        "del": 251
       },
       "vendors": {
         "Anthropic": 18,
-        "Unknown": 30,
+        "Unknown": 31,
         "Google": 3,
         "OpenAI": 3,
         "DeepSeek": 2
@@ -26373,7 +26390,7 @@
         "Anthropic \u2014 Opus 5.5": 5,
         "Unknown \u2014 AI": 2,
         "Google \u2014 Gemini 4 Argon": 2,
-        "Unknown \u2014 LLM": 27,
+        "Unknown \u2014 LLM": 28,
         "OpenAI \u2014 GPT-5.6": 1,
         "OpenAI \u2014 GPT-6": 2,
         "Anthropic \u2014 unspecified": 1,
@@ -26386,7 +26403,7 @@
       },
       "tools": {
         "Direct / API": 19,
-        "Unknown": 30,
+        "Unknown": 31,
         "GitHub Copilot": 2,
         "Codex": 3,
         "Cursor": 1,
@@ -26399,7 +26416,7 @@
         },
         "Unknown": {
           "ins": 295,
-          "del": 113
+          "del": 117
         },
         "Google": {
           "ins": 11,
@@ -26429,7 +26446,7 @@
         },
         "Unknown \u2014 LLM": {
           "ins": 267,
-          "del": 108
+          "del": 112
         },
         "OpenAI \u2014 GPT-5.6": {
           "ins": 3,
@@ -26475,7 +26492,7 @@
         },
         "Unknown": {
           "ins": 295,
-          "del": 113
+          "del": 117
         },
         "GitHub Copilot": {
           "ins": 10,
@@ -28008,25 +28025,25 @@
       }
     },
     "2026-12-16": {
-      "patches": 24,
+      "patches": 26,
       "lines": {
-        "ins": 522,
-        "del": 622
+        "ins": 554,
+        "del": 673
       },
       "vendors": {
         "OpenAI": 2,
         "Anthropic": 2,
-        "Unknown": 20
+        "Unknown": 22
       },
       "models": {
         "OpenAI \u2014 GPT-6.3": 2,
         "Anthropic \u2014 Opus 5.5": 2,
-        "Unknown \u2014 LLM": 20
+        "Unknown \u2014 LLM": 22
       },
       "tools": {
         "OpenCode": 2,
         "Direct / API": 2,
-        "Unknown": 20
+        "Unknown": 22
       },
       "vendor_lines": {
         "OpenAI": {
@@ -28038,8 +28055,8 @@
           "del": 2
         },
         "Unknown": {
-          "ins": 475,
-          "del": 615
+          "ins": 507,
+          "del": 666
         }
       },
       "model_lines": {
@@ -28052,8 +28069,8 @@
           "del": 2
         },
         "Unknown \u2014 LLM": {
-          "ins": 475,
-          "del": 615
+          "ins": 507,
+          "del": 666
         }
       },
       "tool_lines": {
@@ -28066,8 +28083,8 @@
           "del": 2
         },
         "Unknown": {
-          "ins": 475,
-          "del": 615
+          "ins": 507,
+          "del": 666
         }
       }
     },
@@ -28336,9 +28353,153 @@
           "del": 1
         }
       }
+    },
+    "2026-12-23": {
+      "patches": 5,
+      "lines": {
+        "ins": 51,
+        "del": 22
+      },
+      "vendors": {
+        "Anthropic": 1,
+        "Unknown": 3,
+        "DeepSeek": 1
+      },
+      "models": {
+        "Anthropic \u2014 mythos-5.2": 1,
+        "Unknown \u2014 unspecified": 2,
+        "DeepSeek \u2014 DeepSeek V4.1": 1,
+        "Unknown \u2014 LLM": 1
+      },
+      "tools": {
+        "Direct / API": 2,
+        "Cursor": 2,
+        "Unknown": 1
+      },
+      "vendor_lines": {
+        "Anthropic": {
+          "ins": 2,
+          "del": 3
+        },
+        "Unknown": {
+          "ins": 46,
+          "del": 18
+        },
+        "DeepSeek": {
+          "ins": 3,
+          "del": 1
+        }
+      },
+      "model_lines": {
+        "Anthropic \u2014 mythos-5.2": {
+          "ins": 2,
+          "del": 3
+        },
+        "Unknown \u2014 unspecified": {
+          "ins": 41,
+          "del": 17
+        },
+        "DeepSeek \u2014 DeepSeek V4.1": {
+          "ins": 3,
+          "del": 1
+        },
+        "Unknown \u2014 LLM": {
+          "ins": 5,
+          "del": 1
+        }
+      },
+      "tool_lines": {
+        "Direct / API": {
+          "ins": 5,
+          "del": 4
+        },
+        "Cursor": {
+          "ins": 41,
+          "del": 17
+        },
+        "Unknown": {
+          "ins": 5,
+          "del": 1
+        }
+      }
     }
   },
   "commits": [
+    {
+      "sha": "aa91f06bfa6723ea09ea9ebdfa0de59f21c6b24b",
+      "author": "Aditya Merchant",
+      "author_email": "adityamerchant08@gmail.com",
+      "committer": "Ilya Dryomov",
+      "committer_email": "idryomov@gmail.com",
+      "author_date": "2026-12-14T09:49:16+05:30",
+      "commit_date": "2026-12-23T09:23:28+01:00",
+      "subject": "libceph: use alloc_page() for ceph_pagelist pages",
+      "tags": [
+        "Claude:mythos-5.2"
+      ],
+      "insertions": 2,
+      "deletions": 3
+    },
+    {
+      "sha": "8cb3bba5dbf0f30fd6922811747bbbf83cb55465",
+      "author": "Daehyeon Ko",
+      "author_email": "4ncienth@gmail.com",
+      "committer": "Ilya Dryomov",
+      "committer_email": "idryomov@gmail.com",
+      "author_date": "2026-09-15T08:58:17+09:00",
+      "commit_date": "2026-12-23T09:23:28+01:00",
+      "subject": "libceph: validate CRUSH bucket references before use",
+      "tags": [
+        "Cursor"
+      ],
+      "insertions": 35,
+      "deletions": 16
+    },
+    {
+      "sha": "cbc53c2f9c4938d16a33ebf9d4d603a935084954",
+      "author": "Wentao Liang",
+      "author_email": "vulab@iscas.ac.cn",
+      "committer": "Ilya Dryomov",
+      "committer_email": "idryomov@gmail.com",
+      "author_date": "2026-11-04T02:15:29Z",
+      "commit_date": "2026-12-23T09:23:27+01:00",
+      "subject": "ceph: drop the mds request if the inline read getattr fails",
+      "tags": [
+        "DeepSeek-V4.1-Flash and OpenAI Codex"
+      ],
+      "insertions": 3,
+      "deletions": 1
+    },
+    {
+      "sha": "72945e4c5cf17f99853d377e1722d959b2fa496d",
+      "author": "Dairui Zhang",
+      "author_email": "zhangdairui@gmail.com",
+      "committer": "Ilya Dryomov",
+      "committer_email": "idryomov@gmail.com",
+      "author_date": "2026-10-02T10:30:00+08:00",
+      "commit_date": "2026-12-23T09:23:27+01:00",
+      "subject": "libceph: bound sparse-read consumption to received data in secure mode",
+      "tags": [
+        "Cursor"
+      ],
+      "insertions": 6,
+      "deletions": 1
+    },
+    {
+      "sha": "d4f1bcad70a55807fd548382dd6bc54505a63476",
+      "author": "Yucan Sun",
+      "author_email": "Ycsuun@gmail.com",
+      "committer": "Ilya Dryomov",
+      "committer_email": "idryomov@gmail.com",
+      "author_date": "2026-10-02T15:09:16+08:00",
+      "commit_date": "2026-12-23T09:23:27+01:00",
+      "subject": "libceph: refresh middle buffers for incoming messages",
+      "tags": [
+        "LLM"
+      ],
+      "insertions": 5,
+      "deletions": 1
+    },
     {
       "sha": "287c2557cdf3a59886c8c9e1790abca366c9096e",
       "author": "Benjamin Cab\u00e9",
@@ -29467,6 +29628,36 @@
       ],
       "insertions": 10,
       "deletions": 0
+    },
+    {
+      "sha": "11f6aa2e6dfbfec459f971cbf1dbef82437d6805",
+      "author": "Frank Li",
+      "author_email": "Frank.Li@nxp.com",
+      "committer": "Vinod Koul",
+      "committer_email": "vkoul@kernel.org",
+      "author_date": "2026-11-03T14:52:35-05:00",
+      "commit_date": "2026-12-16T22:10:44+05:30",
+      "subject": "async_tx: use dmaengine_prep_dma_(pq|pq_val|interrupt|xor) instead of direct callback",
+      "tags": [
+        "LLM"
+      ],
+      "insertions": 25,
+      "deletions": 40
+    },
+    {
+      "sha": "f70728fc2700febf0346e1249cead2f421b0a11f",
+      "author": "Frank Li",
+      "author_email": "Frank.Li@nxp.com",
+      "committer": "Vinod Koul",
+      "committer_email": "vkoul@kernel.org",
+      "author_date": "2026-11-03T14:52:33-05:00",
+      "commit_date": "2026-12-16T22:10:44+05:30",
+      "subject": "async_tx: replace direct ->device_prep*() calls with standard DMA engine API",
+      "tags": [
+        "LLM"
+      ],
+      "insertions": 7,
+      "deletions": 11
     },
     {
       "sha": "cee17ebc641e42387236650fc812635f0432d091",
@@ -36265,6 +36456,21 @@
       "deletions": 0
     },
     {
+      "sha": "4dbb746bb236b2da90549f0e3240e3da2c50022c",
+      "author": "Rosen Penev",
+      "author_email": "rosenp@gmail.com",
+      "committer": "Vinod Koul",
+      "committer_email": "vkoul@kernel.org",
+      "author_date": "2026-09-15T11:09:19-07:00",
+      "commit_date": "2026-11-20T14:33:02+05:30",
+      "subject": "dmaengine: bestcomm: drop unneeded sram exports",
+      "tags": [
+        "LLM"
+      ],
+      "insertions": 0,
+      "deletions": 4
+    },
+    {
       "sha": "6f85b686fce9dd00202f5c687ab836682b3bdaa7",
       "author": "Karl Mehltretter",
       "author_email": "kmehltretter@gmail.com",
@@ -41651,6 +41857,21 @@
       ],
       "insertions": 12,
       "deletions": 13
+    },
+    {
+      "sha": "afd88e7ad78170040612f608203734156b8a9eb1",
+      "author": "Srinivas Kandagatla",
+      "author_email": "srinivas.kandagatla@oss.qualcomm.com",
+      "committer": "Vinod Koul",
+      "committer_email": "vkoul@kernel.org",
+      "author_date": "2026-10-20T08:38:55+01:00",
+      "commit_date": "2026-11-02T12:41:16+05:30",
+      "subject": "soundwire: stream: skip bps mismatch check for PDM streams",
+      "tags": [
+        "LLM"
+      ],
+      "insertions": 3,
+      "deletions": 1
     },
     {
       "sha": "f4dcbba2ec358f7079daddcda7594dad9746326a",
